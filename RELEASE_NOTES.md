@@ -26,7 +26,7 @@ Bitweb v1.1.0 is the first public release of the dedicated Bitweb Argon2id GPU m
 - AMD telemetry through Linux `amdgpu`
 - AMD telemetry through the Windows ADLX driver interface
 - GPU utilisation, temperature, graphics clock, power and fan reporting when supported
-- Two-minute Miner Report with interval and session statistics
+- Five-minute Miner Report with interval and session statistics
 - Submitted, accepted, stale, rejected and block-solved share counters
 - Scalable network, Stratum, target and share-difficulty display
 - Correct Argon2id difficulty display scaling
